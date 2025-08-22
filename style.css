@@ -1,0 +1,175 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Open Sans', sans-serif;
+  overflow-x: hidden;
+  color: #fff;
+}
+
+/* Vídeo de fundo */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Conteúdo centralizado */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#main-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+}
+
+#second-div h2 {
+    color: black;
+    font-size: 30px;
+}
+
+/* Blocos de conteúdo com animação */
+.conteudo-block {
+  animation: subir 1s ease-out forwards;
+  margin-bottom: 30px;
+  background: rgba(179, 174, 174, 0.9);
+  border: 1px solid rgba(255,255,255,0.9);
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Títulos */
+#h1-main {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3em;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+#h2-main {
+  font-size: 2.5em;
+  font-family: 'Open Sans', sans-serif;
+  margin-bottom: 10px;
+}
+
+/* Sobre mim */
+#sobre-mim p {
+  font-size: 1.1em;
+  color: black;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Animação subir */
+@keyframes subir {
+  0% { opacity: 0; transform: translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Container dos ícones */
+#icones {
+  position: fixed;
+  bottom: 20px;      /* fixa no canto inferior */
+  right: 20px;       /* fixa no canto direito */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centraliza verticalmente dentro da div */
+  align-items: center;     /* centraliza horizontalmente */
+  gap: 20px;               /* espaçamento entre ícones */
+  height: auto;           /* defina a altura conforme necessário */
+  width: 80px;             /* largura opcional */
+
+  background-color: rgba(255, 255, 255, 0.1); /* opcional: fundo translúcido */
+  border-radius: 10px;                        /* bordas arredondadas */
+  padding: 10px;
+}
+
+/* Ícones */
+#icones .icone img {
+  width: 60px;           /* tamanho fixo */
+  height: 60px;
+  object-fit: contain;   /* mantém proporção */
+  transition: transform 0.3s;
+  display: block;        /* garante que o link funcione */
+}
+
+/* Efeito hover */
+#icones .icone img:hover {
+  transform: scale(1.1);
+}
+
+#icones .icone img {
+    width: 80px;
+    height: 80px;
+  }
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+  #h1-main { font-size: 2em; }
+  #h2-main { font-size: 2em; }
+  #sobre-mim p { font-size: 1em; }
+  .icone { width: 50px; height: 50px; bottom: 15px; right: 15px; }
+}
+
+#projetos {
+    z-index: 0;
+}
+
+#blocos-de-projetos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    background: rgba(97, 96, 96, 0.9);
+    border: 1px solid rgba(179, 174, 174, 0.9);
+    border-radius: 10px;
+}
+
+.bloco-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid purple;
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+.bloco {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    flex-grow: 1;
+    font-size: 1.1em;
+    color: black;
+}
+
+#bg-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Aqui você ajusta a opacidade */
+  z-index: 0;
+}
